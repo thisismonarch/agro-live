@@ -2072,6 +2072,23 @@ Updated: ${new Date().toLocaleTimeString()}
 .v66-toggle{width:100%;margin:6px 0 10px;padding:14px;border-radius:12px;border:1px solid #236b42;background:#236b42;color:#fff;font-weight:600;font-size:15px;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
 .v66-send{width:100%;margin-top:12px;padding:12px;border-radius:12px;border:0;background:#236b42;color:#fff;font-weight:600;cursor:pointer}
 #v66Plan{border:1px solid var(--border-color);border-radius:14px;padding:14px;background:var(--bg-primary)}
+.v80-card{margin:14px 0;padding:12px;border:1px solid var(--border-color);border-radius:14px;background:var(--bg-primary)}
+.v80-card video{width:100%;border-radius:10px;background:#000;display:block}
+.v80-head{font-weight:700;margin-bottom:8px}
+.v80-blurb{font-size:13px;color:var(--text-secondary);margin:8px 0 0;line-height:1.5}
+.v80-chapters{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 2px}
+.v80-chapters button{border:1px solid var(--border-color);background:none;border-radius:999px;padding:5px 10px;font-size:12px;cursor:pointer;color:inherit}
+.v80-chapters button:hover{border-color:#236b42}
+.v81-pop{position:fixed;inset:0;background:rgba(8,15,10,.7);display:none;align-items:center;justify-content:center;z-index:12500;padding:16px}
+.v81-pop.open{display:flex}
+.v81-card{background:var(--bg-primary);border-radius:14px;width:min(720px,100%);max-height:92vh;overflow:auto;padding:14px}
+.v81-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.v81-x{border:none;background:none;font-size:18px;cursor:pointer;color:inherit;padding:4px 8px}
+.v81-card video{width:100%;border-radius:10px;background:#000;display:block}
+.v81-note{font-size:13px;color:var(--text-secondary);margin:10px 0 0}
+.v81-actions{display:flex;justify-content:flex-end;margin-top:10px}
+.v81-close{border:1px solid #236b42;background:#236b42;color:#fff;border-radius:10px;padding:8px 14px;cursor:pointer}
+.plan-locked > .v80-card{display:block !important}
 </style>
 <script>
 /* v37: if the primary Chart.js CDN is blocked or slow, fall back to a second CDN and redraw. */
@@ -8653,6 +8670,63 @@ function v67Freeze(){
 v58Intel = function () {};
 // v58Tags rewrote the Traders and Enterprise link blocks on every tick; v59Tags now does the same job with no rewrite.
 v58Tags = function () {};
+
+// ==================== Walkthrough videos on their tabs ====================
+const V80_FULL = [
+  ['Overview and Overview (Pro)', 0, 'agrofix-1-overview-pro'], ['Market', 86.3, 'agrofix-2-market'], ['Intelligence', 191.0, 'agrofix-3-intelligence'],
+  ['Traders', 359.7, 'agrofix-4-traders'], ['Buying process', 412.3, 'agrofix-buying-process'], ['Selling process', 596.6, 'agrofix-selling-process'],
+  ['Enterprise', 791.4, 'agrofix-5-enterprise'], ['Terminal', 879.6, 'agrofix-6-terminal']
+];
+const v80Card = (id, title, file, blurb) => `<section class="v80-card" id="${id}"><div class="v80-head">🎥 ${title}</div><video controls playsinline preload="metadata" src="videos/${file}.mp4"></video><p class="v80-blurb">${blurb}</p></section>`;
+const v80Full = () => `<section class="v80-card" id="v80Full-card"><div class="v80-head">🎥 Full walkthrough · about 15 minutes</div><video id="v80Full" controls playsinline preload="metadata" src="videos/agrofix-full-walkthrough.mp4"></video><div class="v80-chapters">${V80_FULL.map(([t, s]) => `<button type="button" onclick="v80Seek(${s})">${t}</button>`).join('')}</div><p class="v80-blurb">Chapters above jump to each part. Each tab also has its own short video.</p></section>`;
+function v80Seek(t){ const v = document.getElementById('v80Full'); if (!v) return; v.currentTime = t; v.play && v.play().catch(() => {}); v.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+function v80Place(){
+  const put = (hostId, id, html, where) => {
+    if (document.getElementById(id)) return;
+    const host = document.getElementById(hostId); if (!host) return;
+    const wrap = document.createElement('div'); wrap.innerHTML = html; const el = wrap.firstElementChild;
+    if (where === 'afterMetrics') { const m = host.querySelector('.metrics-grid'); m ? m.insertAdjacentElement('afterend', el) : host.prepend(el); }
+    else if (where === 'afterBanner') { const b = host.querySelector('#intelUpgradeBanner'); b ? b.insertAdjacentElement('afterend', el) : host.prepend(el); }
+    else host.prepend(el);
+  };
+  put('overviewTab', 'v80-overview', v80Card('v80-overview', 'Overview and Overview (Pro)', 'agrofix-1-overview-pro', 'The dashboard, the country analysis and the upgrade to Overview (Pro).'), 'afterBanner');
+  put('marketTab', 'v80-market', v80Card('v80-market', 'Market', 'agrofix-2-market', 'Watchlist, commodities, order setup, positions and margin trading.'), 'afterMetrics');
+  put('proTab', 'v80-intel', v80Card('v80-intel', 'Intelligence', 'agrofix-3-intelligence', 'Drivers, trade options, routes, compliance, tariffs and weather.'), 'top');
+  put('tradersTab', 'v80-selling', v80Card('v80-selling', 'Selling process', 'agrofix-selling-process', 'How to list, verify and sell a commodity on Traders.'), 'top');
+  put('tradersTab', 'v80-buying', v80Card('v80-buying', 'Buying process', 'agrofix-buying-process', 'How to buy physical commodities on Traders, from offer to delivery.'), 'top');
+  put('tradersTab', 'v80-traders', v80Card('v80-traders', 'Traders', 'agrofix-4-traders', 'The Traders marketplace: listings, orders, holdings and merchants.'), 'top');
+  put('enterpriseTab', 'v80-enterprise', v80Card('v80-enterprise', 'Enterprise', 'agrofix-5-enterprise', 'Enterprise features, requests and collateral.'), 'top');
+  put(document.getElementById('terminalPage') ? 'terminalPage' : 'terminalTab', 'v80-terminal', v80Card('v80-terminal', 'Terminal', 'agrofix-6-terminal', 'Ask about prices, origins, routes and requirements in plain language.'), 'top');
+}
+document.addEventListener('DOMContentLoaded', v80Place);
+if (typeof switchTab === 'function') { const _sw80 = switchTab; switchTab = function () { const r = _sw80.apply(this, arguments); v80Place(); return r; }; }
+
+// ==================== Walkthrough popup after login, and Start here in the profile menu ====================
+function v81Open(){
+  let o = document.getElementById('v81Pop');
+  if (!o) {
+    o = document.createElement('div'); o.id = 'v81Pop'; o.className = 'v81-pop';
+    o.innerHTML = `<div class="v81-card" role="dialog" aria-modal="true" aria-label="Welcome walkthrough"><div class="v81-top"><b>Welcome to Agrofix</b><button type="button" class="v81-x" onclick="v81Close()" aria-label="Close">✕</button></div><video id="v81Video" controls playsinline muted preload="auto" src="videos/agrofix-full-walkthrough.mp4"></video><p class="v81-note">A walkthrough of every tab. Find it again under Start here in your profile menu.</p><div class="v81-actions"><button type="button" class="v81-close" onclick="v81Close()">Close</button></div></div>`;
+    document.body.appendChild(o);
+  }
+  o.classList.add('open');
+  const vid = document.getElementById('v81Video'); if (vid) { vid.defaultMuted = true; vid.muted = true; vid.currentTime = 0; const p = vid.play && vid.play(); if (p && p.catch) p.catch(() => {}); }
+}
+function v81Close(){
+  const o = document.getElementById('v81Pop'); if (o) o.classList.remove('open');
+  const vid = document.getElementById('v81Video'); if (vid) vid.pause();
+}
+// After each login, the walkthrough opens once; it can be closed at once
+document.addEventListener('DOMContentLoaded', () => { const f = document.querySelector('form[onsubmit*="handleLogin"]'); if (f) f.addEventListener('submit', () => setTimeout(v81Open, 700)); });
+// Profile menu: Start here
+function v81AddMenu(){
+  const menu = document.getElementById('profileMenu'); if (!menu || menu.querySelector('[data-start]')) return;
+  const b = document.createElement('button'); b.type = 'button'; b.dataset.start = '1'; b.textContent = '▶️ Start here';
+  b.onclick = () => { menu.classList.remove('open'); v81Open(); };
+  const first = menu.querySelector('button'); first ? menu.insertBefore(b, first) : menu.appendChild(b);
+}
+document.addEventListener('DOMContentLoaded', v81AddMenu);
+setInterval(v81AddMenu, 1000);
 </script>
 
         <!-- WhatsApp Alert Preview Modal -->
