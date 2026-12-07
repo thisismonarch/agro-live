@@ -1,0 +1,36 @@
+/* Agrofix legacy styles: Agrofix theme overrides
+   Copied verbatim from legacy/index.html lines 873-905 (same order as the original cascade). */
+
+/* ===== Agrofix theme overrides (matches agrofix.com palette and type) ===== */
+h1, h2, .login-box h1, .top-bar-left h2, .section-title {
+    font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    color: var(--primary-brown);
+}
+html.dark-mode h1, html.dark-mode h2, html.dark-mode .login-box h1, html.dark-mode .top-bar-left h2, html.dark-mode .section-title {
+    color: #f3f5f2;
+}
+html.dark-mode body { background: #0b110d; }
+.login-screen, body { background: #f7f6f0; }
+.login-btn {
+    background: linear-gradient(135deg, #183d2a, #236b42) !important;
+    border-radius: 999px;
+}
+.login-btn:hover { box-shadow: 0 12px 24px rgba(24,61,42,0.25); }
+.wallet-btn {
+    background: #78a96b !important;
+    color: #0b110d !important;
+    border-radius: 999px;
+}
+.wallet-btn:hover { box-shadow: 0 12px 24px rgba(120,169,107,0.3); }
+.login-box, .top-bar, .metric-card, .content-box, .route-card, .position-card {
+    border-radius: 16px;
+}
+input:focus { border-color: #236b42; box-shadow: 0 0 0 3px rgba(35,107,66,0.12); }
+.currency-btn:hover { border-color: #236b42; }
+.currency-btn.active { background: #236b42; border-color: #236b42; color: #ffffff; }
+html.dark-mode .currency-btn.active { background: #d4a474; border-color: #d4a474; color: #0b110d; }
+html.dark-mode .login-screen { background: #0b110d; }
+html.dark-mode .login-box { background: #131e16; }
+

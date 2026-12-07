@@ -1,0 +1,139 @@
+/* Agrofix legacy styles: dropdown navigation
+   Copied verbatim from legacy/index.html lines 521-656 (same order as the original cascade). */
+
+/* ============ DROPDOWN NAVIGATION MENU ============ */
+.nav-dropdown-container {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    z-index: 99999;
+    pointer-events: auto;
+}
+
+.nav-dropdown-trigger {
+    background: linear-gradient(135deg, var(--primary-brown), var(--teal-secondary));
+    color: white;
+    border: none;
+    padding: 0.85rem 1.25rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    opacity: 1;
+}
+
+html.dark-mode .nav-dropdown-trigger {
+    background: linear-gradient(135deg, #8B4513, #236b42);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+.nav-dropdown-trigger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.25);
+}
+
+.nav-dropdown-trigger:active {
+    transform: translateY(0);
+}
+
+.nav-dropdown-trigger.scrolled {
+    opacity: 0.7;
+    padding: 0.75rem 0.95rem;
+    font-size: 12px;
+}
+
+.nav-dropdown-trigger.scrolled .nav-menu-text {
+    display: none;
+}
+
+.nav-menu-icon {
+    font-size: 18px;
+    display: inline-block;
+}
+
+.nav-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 0.75rem);
+    right: 0;
+    background: var(--bg-primary);
+    border: 1.5px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+    min-width: 280px;
+    max-height: 85vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    animation: slideDown 0.25s ease-out;
+    z-index: 99998;
+}
+
+html.dark-mode .nav-dropdown-menu {
+    background: var(--card-bg);
+    border-color: var(--border-color);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.nav-dropdown-item {
+    padding: 1rem 1.25rem;
+    border: none;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    border-bottom: 1px solid var(--border-color);
+    white-space: nowrap;
+}
+
+html.dark-mode .nav-dropdown-item {
+    background: var(--card-bg);
+    color: var(--text-primary);
+    border-bottom-color: var(--border-color);
+}
+
+.nav-dropdown-item:last-child {
+    border-bottom: none;
+}
+
+.nav-dropdown-item:hover {
+    background: var(--bg-secondary);
+    color: var(--gold-accent);
+    padding-left: 1.5rem;
+}
+
+html.dark-mode .nav-dropdown-item:hover {
+    background: var(--card-hover);
+    color: var(--gold-accent-dark);
+}
+
+.nav-dropdown-item.active {
+    background: rgba(35,107,66,0.1);
+    color: var(--gold-accent);
+    font-weight: 700;
+}
+
+html.dark-mode .nav-dropdown-item.active {
+    background: rgba(255,180,77,0.15);
+    color: var(--gold-accent-dark);
+}
+

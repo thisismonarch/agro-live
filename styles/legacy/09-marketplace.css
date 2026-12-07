@@ -1,0 +1,346 @@
+/* Agrofix legacy styles: Traders P2P marketplace
+   Copied verbatim from legacy/index.html lines 1482-1823 (same order as the original cascade). */
+
+/* Traders P2P marketplace */
+#tradersSlot > .trade-wallet-balance { margin-bottom: .8rem; }
+#tradersSlot .p2p-stat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.8rem; margin:1rem 0 1.2rem; }
+#tradersSlot .p2p-stat, #tradersSlot .p2p-panel { background:var(--bg-primary); border:1px solid var(--border-color); border-radius:12px; padding:1rem; }
+#tradersSlot .p2p-stat small, #tradersSlot .p2p-muted { color:var(--text-secondary); }
+#tradersSlot .p2p-stat strong { display:block; font-size:1.35rem; margin-top:.25rem; }
+#tradersSlot .p2p-toolbar { display:flex; gap:.7rem; flex-wrap:wrap; align-items:center; margin:1rem 0; }
+#tradersSlot .p2p-toolbar input, #tradersSlot .p2p-toolbar select, #tradersSlot .p2p-form input, #tradersSlot .p2p-form select { min-width:0; padding:.7rem .8rem; border:1px solid var(--border-color); border-radius:8px; background:var(--bg-primary); color:var(--text-primary); }
+#tradersSlot .p2p-toolbar input { flex:1 1 220px; }
+#tradersSlot .p2p-listing-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:.9rem; }
+#tradersSlot .p2p-listing { border:1px solid var(--border-color); border-radius:12px; padding:1rem; background:var(--bg-primary); }
+#tradersSlot .p2p-listing-top, #tradersSlot .p2p-listing-foot { display:flex; justify-content:space-between; align-items:center; gap:.6rem; flex-wrap:wrap; }
+#tradersSlot .p2p-listing h3 { margin:.55rem 0 .2rem; font-size:1.05rem; }
+#tradersSlot .p2p-delivery-policy, #enterpriseSlot .p2p-delivery-policy { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; margin:.8rem 0 1rem; }
+#tradersSlot .p2p-delivery-policy > div, #enterpriseSlot .p2p-delivery-policy > div { padding:.85rem 1rem; border:1px solid var(--border-color); border-radius:10px; background:var(--bg-primary); }
+#tradersSlot .p2p-delivery-policy strong, #tradersSlot .p2p-delivery-policy span, #enterpriseSlot .p2p-delivery-policy strong, #enterpriseSlot .p2p-delivery-policy span { display:block; }
+#tradersSlot .p2p-delivery-policy span, #enterpriseSlot .p2p-delivery-policy span { margin-top:.25rem; color:var(--text-secondary); font-size:.78rem; line-height:1.45; }
+#tradersSlot .p2p-coming-soon, #enterpriseSlot .p2p-coming-soon { opacity:.78; border-style:dashed !important; }
+#tradersSlot .p2p-performance-note, #enterpriseSlot .p2p-performance-note { color:var(--text-secondary); font-size:.75rem; margin:.2rem 0 .65rem; }
+#tradersSlot .p2p-seller-metrics, #enterpriseSlot .p2p-seller-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.45rem; margin:.8rem 0; padding:.7rem; border-radius:9px; background:var(--bg-secondary); }
+#tradersSlot .p2p-seller-metrics small, #enterpriseSlot .p2p-seller-metrics small { display:block; color:var(--text-secondary); font-size:.68rem; line-height:1.35; }
+#tradersSlot .p2p-seller-metrics strong, #enterpriseSlot .p2p-seller-metrics strong { display:block; font-size:.86rem; margin-top:.18rem; }
+#tradersSlot .p2p-delivery-estimate, #enterpriseSlot .p2p-delivery-estimate { padding:.65rem .75rem; border:1px solid var(--border-color); border-radius:8px; font-size:.78rem; line-height:1.55; margin:.55rem 0 .75rem; }
+#tradersSlot .p2p-reliability, #enterpriseSlot .p2p-reliability { display:inline-flex; align-items:center; gap:.25rem; font-size:.7rem; color:var(--success-green); font-weight:700; }
+@media(max-width:640px) { #tradersSlot .p2p-delivery-policy, #enterpriseSlot .p2p-delivery-policy { grid-template-columns:1fr; } #tradersSlot .p2p-seller-metrics, #enterpriseSlot .p2p-seller-metrics { gap:.3rem; padding:.55rem; } #tradersSlot .p2p-seller-metrics strong, #enterpriseSlot .p2p-seller-metrics strong { font-size:.78rem; } }
+#tradersSlot .p2p-price { font-size:1.25rem; font-weight:800; color:var(--gold-accent); margin:.7rem 0; }
+#tradersSlot .p2p-chip { display:inline-flex; padding:.22rem .5rem; border-radius:999px; background:var(--bg-secondary); color:var(--text-secondary); font-size:.72rem; }
+#tradersSlot .p2p-action { border:1px solid var(--gold-accent); border-radius:8px; padding:.55rem .8rem; background:var(--gold-accent); color:#171717; font-weight:700; cursor:pointer; }
+#tradersSlot .p2p-secondary { border:1px solid var(--border-color); border-radius:8px; padding:.55rem .8rem; background:var(--bg-secondary); color:var(--text-primary); cursor:pointer; }
+#tradersSlot .p2p-form { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.75rem; }
+#tradersSlot .p2p-form label { display:flex; flex-direction:column; gap:.35rem; font-size:.82rem; color:var(--text-secondary); }
+#tradersSlot .p2p-table-wrap { overflow-x:auto; }
+#tradersSlot .p2p-table { width:100%; border-collapse:collapse; min-width:560px; }
+#tradersSlot .p2p-table th, #tradersSlot .p2p-table td { text-align:left; padding:.75rem; border-bottom:1px solid var(--border-color); font-size:.85rem; }
+#tradersSlot .p2p-table th { color:var(--text-secondary); }
+@media(max-width:640px) { #tradersSlot .p2p-listing-grid { grid-template-columns:1fr; } }
+
+
+/* Shared P2P marketplace presentation in Traders and inherited Enterprise view. */
+#tradersSlot #p2pMarketplaceBlock, #enterpriseSlot #p2pMarketplaceBlock { width:100%; max-width:100%; min-width:0; }
+#tradersSlot #p2pMarketplaceBlock .p2p-stat-grid,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-stat-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.85rem; margin:1rem 0 1.25rem; }
+#tradersSlot #p2pMarketplaceBlock .p2p-stat,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-stat { min-width:0; min-height:104px; padding:1rem 1.05rem; border:1px solid var(--border-color); border-radius:14px; background:var(--bg-primary); box-shadow:0 5px 18px rgba(20,35,25,.045); display:flex; flex-direction:column; justify-content:space-between; gap:.55rem; }
+#tradersSlot #p2pMarketplaceBlock .p2p-stat small,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-stat small { color:var(--text-secondary); font-size:.78rem; line-height:1.4; }
+#tradersSlot #p2pMarketplaceBlock .p2p-stat strong,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-stat strong { display:block; font-size:clamp(1.15rem,2vw,1.45rem); line-height:1.3; font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
+#tradersSlot #p2pMarketplaceBlock .p2p-panel,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-panel { margin-top:1rem; padding:clamp(.85rem,2vw,1.25rem); border:1px solid var(--border-color); border-radius:14px; background:var(--bg-primary); box-shadow:0 5px 18px rgba(20,35,25,.04); }
+#tradersSlot #p2pMarketplaceBlock .p2p-listing-grid,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-listing-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:1rem; }
+#tradersSlot #p2pMarketplaceBlock .p2p-listing,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-listing { min-width:0; padding:1.1rem; border:1px solid var(--border-color); border-radius:14px; background:var(--bg-primary); box-shadow:0 5px 16px rgba(20,35,25,.04); }
+#tradersSlot #p2pMarketplaceBlock .p2p-listing-foot,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-listing-foot { display:flex; flex-wrap:wrap; gap:.55rem; }
+#tradersSlot #p2pMarketplaceBlock .p2p-listing-foot button,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-listing-foot button { flex:1 1 125px; min-width:0; }
+#tradersSlot #p2pMarketplaceBlock .p2p-toolbar,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-toolbar { display:flex; flex-wrap:wrap; gap:.7rem; align-items:center; }
+#tradersSlot #p2pMarketplaceBlock .p2p-toolbar input,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-toolbar input { flex:2 1 240px; min-width:0; }
+#tradersSlot #p2pMarketplaceBlock .p2p-toolbar select,
+#enterpriseSlot #p2pMarketplaceBlock .p2p-toolbar select { flex:1 1 155px; min-width:0; }
+#tradersSlot #p2pMarketplaceBlock #tradersRegionalComparison,
+#enterpriseSlot #p2pMarketplaceBlock #tradersRegionalComparison { width:100%; max-width:100%; min-width:0; }
+#tradersSlot #p2pMarketplaceBlock #tradersRegionalComparison > div:first-child,
+#enterpriseSlot #p2pMarketplaceBlock #tradersRegionalComparison > div:first-child { width:100% !important; max-width:100%; min-width:0; overflow-x:auto !important; overflow-y:hidden; -webkit-overflow-scrolling:touch; }
+#tradersSlot #p2pMarketplaceBlock #tradersRegionalComparison table,
+#enterpriseSlot #p2pMarketplaceBlock #tradersRegionalComparison table { width:max-content !important; min-width:720px !important; max-width:none !important; table-layout:auto !important; border-collapse:separate !important; border-spacing:0; }
+#tradersSlot #p2pMarketplaceBlock #tradersRegionalComparison th,
+#tradersSlot #p2pMarketplaceBlock #tradersRegionalComparison td,
+#enterpriseSlot #p2pMarketplaceBlock #tradersRegionalComparison th,
+#enterpriseSlot #p2pMarketplaceBlock #tradersRegionalComparison td { min-width:112px; padding:.85rem 1rem !important; white-space:normal; word-break:normal; overflow-wrap:normal; line-height:1.45; }
+#tradersSlot #p2pMarketplaceBlock #tradersRegionalComparison th:first-child,
+#tradersSlot #p2pMarketplaceBlock #tradersRegionalComparison td:first-child,
+#enterpriseSlot #p2pMarketplaceBlock #tradersRegionalComparison th:first-child,
+#enterpriseSlot #p2pMarketplaceBlock #tradersRegionalComparison td:first-child { min-width:145px; }
+#tradersSlot #p2pMarketplaceBlock #tradersRegionalComparison th:last-child,
+#tradersSlot #p2pMarketplaceBlock #tradersRegionalComparison td:last-child,
+#enterpriseSlot #p2pMarketplaceBlock #tradersRegionalComparison th:last-child,
+#enterpriseSlot #p2pMarketplaceBlock #tradersRegionalComparison td:last-child { min-width:115px; }
+@media(max-width:760px) {
+    #tradersSlot #p2pMarketplaceBlock .p2p-stat-grid,
+    #enterpriseSlot #p2pMarketplaceBlock .p2p-stat-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    #tradersSlot #p2pMarketplaceBlock .p2p-listing-grid,
+    #enterpriseSlot #p2pMarketplaceBlock .p2p-listing-grid { grid-template-columns:minmax(0,1fr); }
+}
+@media(max-width:380px) {
+    #tradersSlot #p2pMarketplaceBlock .p2p-stat-grid,
+    #enterpriseSlot #p2pMarketplaceBlock .p2p-stat-grid { grid-template-columns:minmax(0,1fr); }
+}
+
+/* Keep Watch labels on one line; descriptions may wrap beside them. */
+#dailyBriefCard .watch-row { display:flex; flex-flow:row nowrap; align-items:flex-start; gap:.8rem; }
+#dailyBriefCard .watch-row .watch-label { flex:0 0 76px; min-width:76px; white-space:nowrap; overflow-wrap:normal; word-break:normal; }
+#dailyBriefCard .watch-row > span:last-child { flex:1 1 auto; min-width:0; overflow-wrap:normal; word-break:normal; line-height:1.5; }
+
+/* Mobile table and card repair for Traders + Enterprise.
+   Keep tables readable at their natural width and scroll inside the card,
+   rather than squeezing each word into a narrow column. */
+#tradersSlot .table-wrapper, #enterpriseSlot .table-wrapper,
+#tradersSlot .p2p-table-wrap, #enterpriseSlot .p2p-table-wrap,
+#regionalBlock #regionalComparisonContainer > div:first-child {
+    display:block; width:100%; max-width:100%; min-width:0;
+    overflow-x:auto; overflow-y:hidden; -webkit-overflow-scrolling:touch;
+    overscroll-behavior-inline:contain;
+}
+#tradersSlot .data-table, #enterpriseSlot .data-table,
+#tradersSlot .p2p-table, #enterpriseSlot .p2p-table {
+    width:max-content; min-width:760px !important; max-width:none;
+    table-layout:auto; border-collapse:collapse;
+}
+#tradersSlot .data-table th, #tradersSlot .data-table td,
+#enterpriseSlot .data-table th, #enterpriseSlot .data-table td,
+#tradersSlot .p2p-table th, #tradersSlot .p2p-table td,
+#enterpriseSlot .p2p-table th, #enterpriseSlot .p2p-table td {
+    min-width:88px; max-width:260px; padding:.8rem .9rem;
+    white-space:normal; overflow-wrap:normal; word-break:normal;
+    vertical-align:top; line-height:1.45;
+}
+#tradersSlot .data-table th, #enterpriseSlot .data-table th { white-space:nowrap; }
+#regionalBlock #regionalComparisonContainer table {
+    width:max-content !important; min-width:650px !important; max-width:none !important;
+    table-layout:auto !important; border-collapse:collapse;
+}
+#regionalBlock #regionalComparisonContainer th,
+#regionalBlock #regionalComparisonContainer td {
+    min-width:105px; max-width:230px; white-space:normal;
+    overflow-wrap:normal; word-break:normal; line-height:1.45;
+    vertical-align:middle;
+}
+#regionalBlock #regionalComparisonContainer th:first-child,
+#regionalBlock #regionalComparisonContainer td:first-child { min-width:125px; }
+#tradersSlot .section, #enterpriseSlot .section,
+#tradersSlot .content-box, #enterpriseSlot .content-box,
+#tradersSlot .route-card, #enterpriseSlot .route-card {
+    min-width:0; max-width:100%;
+}
+#tradersSlot img, #enterpriseSlot img, #tradersSlot canvas, #enterpriseSlot canvas,
+#tradersSlot svg, #enterpriseSlot svg { max-width:100%; }
+@media(max-width:640px) {
+    #tradersSlot .metrics-grid, #enterpriseSlot .metrics-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem;
+    }
+    #tradersSlot .metric-card, #enterpriseSlot .metric-card {
+        min-width:0; padding:1rem; overflow:hidden;
+    }
+    #tradersSlot .metric-card *, #enterpriseSlot .metric-card * {
+        overflow-wrap:anywhere;
+    }
+    #tradersSlot .section-title, #enterpriseSlot .section-title {
+        max-width:100%; line-height:1.35; overflow-wrap:break-word;
+    }
+}
+
+.trade-wallet-balance { display:flex; flex-direction:column; gap:.25rem; padding:.85rem 1rem; margin:0 0 1rem; border:1px solid var(--border-color); border-left:3px solid var(--gold-accent); border-radius:9px; background:var(--bg-primary); }
+.trade-wallet-balance span { color:var(--text-secondary); font-size:9px; font-weight:800; letter-spacing:.8px; }
+.trade-wallet-balance strong { font-size:18px; font-weight:800; }
+.trade-wallet-balance small { color:var(--text-secondary); font-size:10px; }
+@media(max-width:768px) { .page-nav .wallet-header-trigger { width:auto; min-width:0; justify-content:flex-start; order:-1; padding:.45rem .7rem; border-radius:999px; } .wallet-header-trigger #headerWalletPortfolio { font-size:13px; } .wallet-header-inline-label { font-size:10px; } }
+
+.wallet-page { color:var(--text-primary); }
+.wallet-page-head { display:flex; justify-content:space-between; align-items:center; gap:1rem; margin:0 0 1.5rem; flex-wrap:wrap; }
+.wallet-kicker { color:var(--text-secondary); font-size:11px; font-weight:800; letter-spacing:1.3px; display:flex; align-items:center; gap:.6rem; }
+.wallet-demo-tag { font-size:9px; letter-spacing:.8px; padding:.25rem .45rem; border-radius:4px; color:#8a5b13; background:rgba(221,165,67,.16); border:1px solid rgba(221,165,67,.35); }
+.wallet-page-head h1 { margin:.25rem 0 .2rem; font-size:30px; letter-spacing:-.7px; }
+.wallet-page-head p,.wallet-panel-heading p { margin:0; color:var(--text-secondary); font-size:13px; }
+.wallet-network-chip { display:inline-flex; align-items:center; gap:.5rem; border:1px solid var(--border-color); border-radius:999px; padding:.6rem .9rem; background:var(--bg-primary); font-size:12px; font-weight:700; }
+.wallet-network-chip span { color:#8b6bd6; font-size:17px; }
+.wallet-overview-card { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; padding:1.5rem; border-radius:14px; background:linear-gradient(115deg,#173d2a,#205b3c 60%,#2d7049); color:#fff; box-shadow:0 10px 28px rgba(18,65,39,.13); }
+.wallet-total-block,.wallet-primary-block { display:flex; flex-direction:column; justify-content:center; min-height:120px; }
+.wallet-overline,.wallet-primary-label small,.wallet-network-caption { color:rgba(255,255,255,.72); font-size:11px; }
+.wallet-total-block>strong { font-size:34px; letter-spacing:-1px; margin:.35rem 0 .1rem; }
+.wallet-total-block>small { color:rgba(255,255,255,.68); font-size:11px; }
+.wallet-primary-block { border-left:1px solid rgba(255,255,255,.2); padding-left:1.5rem; }
+.wallet-primary-label { display:flex; align-items:center; gap:.65rem; font-size:13px; font-weight:700; }
+.wallet-primary-label>span:last-child { display:flex; flex-direction:column; gap:1px; }
+.wallet-usdc-mark { width:30px; height:30px; border-radius:50%; background:#2775ca; display:grid; place-items:center; font-weight:800; }
+.wallet-primary-block>strong { font-size:26px; margin:.5rem 0 .1rem; letter-spacing:-.5px; }
+.wallet-primary-block>strong small { font-size:13px; font-weight:600; }
+.wallet-action-bar { display:flex; gap:.65rem; flex-wrap:wrap; margin:1rem 0 1.25rem; }
+.wallet-action-bar button { display:flex; align-items:center; gap:.5rem; border:1px solid var(--border-color); border-radius:8px; background:var(--bg-primary); color:var(--text-primary); padding:.75rem 1rem; font-weight:700; font-size:12px; cursor:pointer; }
+.wallet-action-bar button:first-child { background:var(--gold-accent); border-color:var(--gold-accent); color:#fff; }
+.wallet-action-bar button span { font-size:16px; }
+.wallet-content-grid { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(260px,.8fr); gap:1rem; align-items:start; }
+.wallet-panel { background:var(--bg-primary); border:1px solid var(--border-color); border-radius:12px; padding:1.15rem 1.25rem; min-width:0; }
+.wallet-panel-heading { display:flex; justify-content:space-between; align-items:center; gap:.75rem; margin-bottom:.8rem; }
+.wallet-panel-heading h2 { margin:0 0 .15rem; font-size:16px; }
+.wallet-privacy-toggle { border:0; background:transparent; color:var(--text-secondary); cursor:pointer; font-size:11px; font-weight:700; }
+.wallet-asset-row { display:flex; align-items:center; gap:.8rem; padding:.85rem 0; border-top:1px solid var(--border-color); }
+.wallet-asset-icon { width:38px; height:38px; flex:0 0 38px; border-radius:50%; display:grid; place-items:center; background:var(--bg-secondary); color:var(--text-primary); font-weight:800; font-size:17px; }
+.wallet-icon-usdc { background:rgba(39,117,202,.13); color:#2775ca; }
+.wallet-asset-meta,.wallet-asset-amount { display:flex; flex-direction:column; min-width:0; }
+.wallet-asset-meta strong,.wallet-asset-amount strong { font-size:12px; }
+.wallet-asset-meta span,.wallet-asset-amount span { color:var(--text-secondary); font-size:10px; }
+.wallet-asset-meta i { font-style:normal; opacity:.6; }
+.wallet-asset-amount { margin-left:auto; text-align:right; }
+.wallet-asset-featured .wallet-asset-meta strong { font-size:13px; }
+.wallet-asset-featured .wallet-asset-amount strong { color:var(--gold-accent); }
+.wallet-activity-list { min-height:150px; }
+.wallet-empty-state { padding:2rem .5rem; text-align:center; color:var(--text-secondary); font-size:12px; }
+.wallet-activity-item { display:flex; align-items:center; gap:.65rem; padding:.8rem 0; border-top:1px solid var(--border-color); }
+.wallet-activity-dot { width:8px; height:8px; border-radius:50%; background:var(--gold-accent); flex:0 0 8px; }
+.wallet-activity-copy { display:flex; flex-direction:column; min-width:0; }
+.wallet-activity-copy strong { font-size:11px; }
+.wallet-activity-copy small { color:var(--text-secondary); font-size:10px; }
+.wallet-activity-amount { margin-left:auto; white-space:nowrap; font-size:11px; font-weight:700; }
+.wallet-demo-disclaimer { display:flex; flex-direction:column; gap:.2rem; margin-top:1rem; padding:.8rem 1rem; border:1px solid rgba(221,165,67,.3); border-radius:8px; background:rgba(221,165,67,.07); font-size:11px; color:var(--text-secondary); }
+.wallet-demo-disclaimer strong { color:var(--text-primary); font-size:11px; }
+.wallet-action-modal { display:none; position:fixed; inset:0; z-index:10050; background:rgba(0,0,0,.58); align-items:center; justify-content:center; padding:1rem; }
+.wallet-action-modal.open { display:flex; }
+.wallet-action-dialog { width:100%; max-width:430px; background:var(--bg-primary); color:var(--text-primary); border:1px solid var(--border-color); border-radius:14px; padding:1.5rem; position:relative; box-shadow:0 22px 70px rgba(0,0,0,.28); }
+.wallet-action-dialog h2 { margin:.5rem 0 .2rem; font-size:21px; }
+.wallet-action-dialog>p { margin:0 0 1rem; color:var(--text-secondary); font-size:12px; }
+.wallet-modal-close { position:absolute; top:.8rem; right:.9rem; border:0; background:transparent; color:var(--text-secondary); font-size:25px; cursor:pointer; }
+.wallet-form-field { margin:.85rem 0; }
+.wallet-form-field label { display:block; margin-bottom:.35rem; font-size:10px; }
+.wallet-form-field input,.wallet-form-field select { width:100%; box-sizing:border-box; padding:.75rem .8rem; border-radius:7px; border:1px solid var(--border-color); background:var(--bg-secondary); color:var(--text-primary); font-size:13px; }
+.wallet-modal-buttons { display:flex; gap:.6rem; margin-top:1.2rem; }
+.wallet-modal-buttons button { flex:1; padding:.75rem; border-radius:7px; font-weight:700; cursor:pointer; }
+.wallet-cancel-btn { border:1px solid var(--border-color); background:var(--bg-secondary); color:var(--text-primary); }
+.wallet-submit-btn { border:1px solid var(--gold-accent); background:var(--gold-accent); color:#fff; }
+html.dark-mode .wallet-panel,html.dark-mode .wallet-network-chip,html.dark-mode .wallet-action-bar button { background-color:var(--bg-primary); }
+@media(max-width:760px) { .wallet-overview-card { grid-template-columns:1fr; gap:.8rem; } .wallet-primary-block { border-left:0; border-top:1px solid rgba(255,255,255,.2); padding:1rem 0 0; min-height:unset; } .wallet-content-grid { grid-template-columns:1fr; } .wallet-total-block { min-height:95px; } .wallet-page-head h1 { font-size:25px; } }
+
+/* Shared presentation parity: Traders and Enterprise render the same marketplace component. */
+#tradersSlot #p2pMarketplaceBlock .p2p-action, #enterpriseSlot #p2pMarketplaceBlock .p2p-action {
+    border:1px solid var(--gold-accent); border-radius:8px; padding:.65rem .9rem;
+    background:var(--gold-accent); color:#171717; font-weight:700; cursor:pointer;
+    text-align:center; display:inline-flex; align-items:center; justify-content:center; line-height:1.35;
+}
+#tradersSlot #p2pMarketplaceBlock .p2p-secondary, #enterpriseSlot #p2pMarketplaceBlock .p2p-secondary {
+    border:1px solid var(--border-color); border-radius:8px; padding:.65rem .9rem;
+    background:var(--bg-secondary); color:var(--text-primary); font-weight:700; cursor:pointer;
+    text-align:center; display:inline-flex; align-items:center; justify-content:center; line-height:1.35;
+}
+#tradersSlot #p2pMarketplaceBlock .p2p-chip, #enterpriseSlot #p2pMarketplaceBlock .p2p-chip {
+    display:inline-flex; align-items:center; max-width:100%; padding:.22rem .55rem; border-radius:999px;
+    background:var(--bg-secondary); color:var(--text-secondary); font-size:.72rem; line-height:1.4;
+}
+#tradersSlot #p2pMarketplaceBlock .p2p-price, #enterpriseSlot #p2pMarketplaceBlock .p2p-price {
+    margin:.7rem 0; color:var(--gold-accent); font-size:1.25rem; font-weight:800; line-height:1.35;
+}
+#tradersSlot #p2pMarketplaceBlock .p2p-listing-foot, #enterpriseSlot #p2pMarketplaceBlock .p2p-listing-foot {
+    display:flex; align-items:stretch; justify-content:stretch; flex-wrap:wrap; gap:.6rem;
+}
+#tradersSlot #p2pMarketplaceBlock .p2p-listing-foot button, #enterpriseSlot #p2pMarketplaceBlock .p2p-listing-foot button {
+    flex:1 1 125px; min-height:42px; margin:0; white-space:normal;
+}
+#tradersSlot #p2pMarketplaceBlock .p2p-toolbar button, #enterpriseSlot #p2pMarketplaceBlock .p2p-toolbar button {
+    min-height:42px; display:inline-flex; align-items:center; justify-content:center;
+}
+/* Commodity Intelligence uses the same responsive card grid in Pro, Traders and Enterprise. */
+.commodity-intelligence-grid { display:grid !important; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:1.25rem; width:100%; max-width:100%; min-width:0; }
+.commodity-intelligence-grid .intelligence-card { width:100%; max-width:100%; min-width:0; box-sizing:border-box; overflow:hidden; }
+.commodity-intelligence-grid .intelligence-card > div,
+.commodity-intelligence-grid .intelligence-card p,
+.commodity-intelligence-grid .intelligence-card li { min-width:0; overflow-wrap:anywhere; }
+.commodity-intelligence-grid .intelligence-card > div > div > div { min-width:0; }
+@media(max-width:640px) { .commodity-intelligence-grid { grid-template-columns:minmax(0,1fr); gap:1rem; } }
+/* Compact settlement label so the method and status badge never collide or escape the metric card. */
+.metrics-grid .metric-card { min-width:0; }
+.metrics-grid .settlement-metric { display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:.55rem; font-size:clamp(1rem,2.2vw,1.2rem) !important; line-height:1.35; min-width:0; }
+.settlement-method { display:block; max-width:100%; overflow-wrap:normal; word-break:normal; }
+.settlement-metric .soon-tag { display:inline-flex; align-items:center; margin:0; white-space:nowrap; vertical-align:initial; }
+@media(max-width:480px) { .metrics-grid .settlement-metric { font-size:1rem !important; } }
+
+/* Keep the intelligence price and information control inside the white quote panel. */
+.commodity-intelligence-grid .intelligence-now-row {
+    display:grid !important; grid-template-columns:minmax(0,1fr) 34px; align-items:start;
+    gap:0.5rem; width:100%; max-width:100%; min-width:0; box-sizing:border-box;
+}
+.commodity-intelligence-grid .intelligence-now-copy { min-width:0; width:100%; overflow-wrap:anywhere; }
+.commodity-intelligence-grid .intelligence-current-price {
+    min-width:0; max-width:100%; font-size:clamp(1.35rem,5vw,1.8rem); font-weight:700;
+    line-height:1.2; color:var(--text-primary); overflow-wrap:anywhere;
+}
+.commodity-intelligence-grid .intelligence-current-price span {
+    font-size:0.9rem; color:var(--text-secondary); white-space:nowrap;
+}
+.commodity-intelligence-grid .intelligence-price-move {
+    min-width:0; max-width:100%; font-size:0.9rem; line-height:1.5; color:var(--text-secondary);
+    margin-top:0.4rem; overflow-wrap:anywhere; word-break:normal;
+}
+.commodity-intelligence-grid .intelligence-info-button {
+    display:flex; align-items:center; justify-content:center; flex:0 0 34px;
+    width:34px; min-width:34px; max-width:34px; height:34px; padding:0; margin:0;
+    box-sizing:border-box; border:1px solid var(--border-color); border-radius:50%;
+    background:var(--bg-secondary); color:var(--gold-accent); font-size:1rem; line-height:1;
+    cursor:pointer; justify-self:end; position:relative; z-index:1;
+}
+.commodity-intelligence-grid .intelligence-info-button:focus-visible { outline:2px solid var(--gold-accent); outline-offset:2px; }
+/* Preserve the established demo-equity currency presentation without clipping on mobile. */
+#synEquity { display:block; max-width:100%; min-width:0; white-space:nowrap; font-size:clamp(1.25rem,5vw,1.75rem); letter-spacing:-0.04em; font-variant-numeric:tabular-nums; }
+
+/* v31 order-management experience
+   v32 seller mode and paid listing workflow */
+/* Fixed G1: in the original a stray comment terminator made the browser drop this rule. */
+#tradersSlot .p2p-order-centre,#enterpriseSlot .p2p-order-centre{margin-top:1rem;border:1px solid var(--border-color);border-radius:14px;background:var(--bg-primary);padding:1rem;min-width:0}
+#tradersSlot .p2p-order-tabs,#enterpriseSlot .p2p-order-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0 1rem}
+#tradersSlot .p2p-order-tabs button,#enterpriseSlot .p2p-order-tabs button{border:1px solid var(--border-color);border-radius:8px;padding:.55rem .85rem;background:var(--bg-secondary);color:var(--text-primary);font:inherit;font-size:.82rem;cursor:pointer}
+#tradersSlot .p2p-order-tabs button.active,#enterpriseSlot .p2p-order-tabs button.active{background:var(--accent-color,#236b42);border-color:var(--accent-color,#236b42);color:#fff}
+#tradersSlot .p2p-order-summary,#enterpriseSlot .p2p-order-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;margin:.75rem 0 1rem}
+#tradersSlot .p2p-order-summary>div,#enterpriseSlot .p2p-order-summary>div{border:1px solid var(--border-color);border-radius:10px;padding:.75rem;background:var(--bg-secondary)}
+#tradersSlot .p2p-order-summary strong,#enterpriseSlot .p2p-order-summary strong{display:block;font-size:1.2rem;margin-top:.25rem}
+#tradersSlot .p2p-order-card,#enterpriseSlot .p2p-order-card{border:1px solid var(--border-color);border-radius:12px;padding:1rem;margin:.75rem 0;background:var(--bg-secondary);min-width:0}
+#tradersSlot .p2p-order-card-head,#enterpriseSlot .p2p-order-card-head{display:flex;justify-content:space-between;gap:.75rem;align-items:flex-start;flex-wrap:wrap}
+#tradersSlot .p2p-order-pill,#enterpriseSlot .p2p-order-pill{display:inline-flex;padding:.25rem .55rem;border-radius:999px;background:rgba(217,151,44,.14);font-size:.72rem;font-weight:700}
+#tradersSlot .p2p-order-meta,#enterpriseSlot .p2p-order-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:.8rem 0;font-size:.82rem}
+#tradersSlot .p2p-order-meta>div,#enterpriseSlot .p2p-order-meta>div{min-width:0}
+#tradersSlot .p2p-order-meta small,#enterpriseSlot .p2p-order-meta small{display:block;color:var(--text-secondary);margin-bottom:.2rem}
+#tradersSlot .p2p-order-timeline,#enterpriseSlot .p2p-order-timeline{display:flex;gap:.35rem;flex-wrap:wrap;margin:.75rem 0}
+#tradersSlot .p2p-order-step,#enterpriseSlot .p2p-order-step{font-size:.7rem;padding:.35rem .5rem;border:1px solid var(--border-color);border-radius:7px;color:var(--text-secondary)}
+#tradersSlot .p2p-order-step.done,#enterpriseSlot .p2p-order-step.done{border-color:#39865b;background:rgba(57,134,91,.1);color:var(--text-primary)}
+#tradersSlot .p2p-order-actions,#enterpriseSlot .p2p-order-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+#tradersSlot .p2p-order-actions button,#enterpriseSlot .p2p-order-actions button{border:1px solid var(--border-color);border-radius:8px;padding:.5rem .7rem;background:var(--bg-primary);color:var(--text-primary);font:inherit;font-size:.78rem;cursor:pointer}
+#tradersSlot .p2p-order-actions button.primary,#enterpriseSlot .p2p-order-actions button.primary{background:var(--accent-color,#236b42);border-color:var(--accent-color,#236b42);color:white}
+#tradersSlot .p2p-order-history,#enterpriseSlot .p2p-order-history{font-size:.76rem;color:var(--text-secondary);line-height:1.7;margin-top:.65rem}
+#tradersSlot .p2p-order-note,#enterpriseSlot .p2p-order-note{font-size:.76rem;color:var(--text-secondary);padding:.7rem;border-radius:8px;background:var(--bg-primary);margin-top:.7rem}
+@media(max-width:640px){#tradersSlot .p2p-order-summary,#enterpriseSlot .p2p-order-summary{grid-template-columns:repeat(2,minmax(0,1fr))}#tradersSlot .p2p-order-meta,#enterpriseSlot .p2p-order-meta{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* v32 two-sided Traders marketplace and seller workspace */
+.p2p-mode-switch{display:flex;gap:.55rem;margin:1rem 0;padding:.3rem;background:var(--bg-secondary);border:1px solid var(--border-color);border-radius:12px;width:max-content;max-width:100%}
+.p2p-mode-switch button{border:0;border-radius:9px;padding:.7rem 1.15rem;background:transparent;color:var(--text-secondary);font:inherit;font-weight:700;cursor:pointer}
+.p2p-mode-switch button.active{background:var(--bg-primary);color:var(--text-primary);box-shadow:0 1px 5px rgba(0,0,0,.12)}
+.p2p-seller-workspace{border:1px solid var(--border-color);border-radius:14px;padding:1rem;background:var(--bg-primary);margin:1rem 0}
+.p2p-seller-welcome,.p2p-seller-actions{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.p2p-seller-welcome{padding:.25rem 0 1rem;border-bottom:1px solid var(--border-color)}
+.p2p-seller-actions{padding:1rem 0 .35rem}
+@media(max-width:620px){.p2p-mode-switch{width:100%}.p2p-mode-switch button{flex:1}.p2p-seller-workspace{padding:.75rem}.p2p-seller-actions .p2p-action{width:100%}}
+
+
+/* v33 seller verification, stock assurance and order workflow */
+#tradersSlot .p2p-panel{min-width:0}
+#tradersSlot .p2p-form input[type="file"]{max-width:100%;font-size:.78rem}
+#tradersSlot .p2p-verification-status{display:inline-flex;gap:.3rem;align-items:center}
+#tradersSlot .p2p-order-step{white-space:normal}
+#tradersSlot .p2p-order-note{line-height:1.55}
+
+.plan-locked > *:not(.plan-gate){display:none !important}.plan-gate{display:none;border:1px solid var(--gold-accent);border-radius:14px;padding:22px;margin:0 0 14px;background:var(--bg-primary);color:var(--text-primary);max-width:860px}.plan-locked .plan-gate{display:block}.plan-gate-kicker{font-size:.7rem;letter-spacing:.12em;font-weight:700;color:var(--gold-accent);text-transform:uppercase}.plan-gate h3{font-size:1.3rem;margin:8px 0 6px}.plan-gate-list{margin:10px 0 0;padding-left:20px;line-height:1.75;color:var(--text-primary)}.plan-gate-skeleton{margin:16px 0 4px;display:grid;gap:8px}.plan-gate-skeleton span{display:block;height:12px;border-radius:6px;background:var(--border-color);opacity:.6}.plan-gate-skeleton span:nth-child(2){width:72%}.plan-gate-skeleton span:nth-child(3){width:48%}.plan-gate-note{font-size:.8rem;color:var(--text-secondary);margin-top:10px}.plan-gate button{margin-top:8px;padding:0.6rem 1.1rem;border-radius:999px;border:0;background:var(--gold-accent);color:#fff;font-weight:600;cursor:pointer}
+

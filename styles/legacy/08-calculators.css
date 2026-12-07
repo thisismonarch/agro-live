@@ -1,0 +1,63 @@
+/* Agrofix legacy styles: responsive containment and calculators
+   Copied verbatim from legacy/index.html lines 1426-1481 (same order as the original cascade). */
+
+/* Responsive containment: prevent labels, values and controls breaking card borders */
+#tradersSlot, #enterpriseSlot, #tradersSlot *, #enterpriseSlot * { box-sizing:border-box; min-width:0; }
+#tradersSlot .p2p-stat, #tradersSlot .p2p-panel, #tradersSlot .p2p-listing,
+#enterpriseSlot .content-box, #enterpriseSlot .section { max-width:100%; overflow-wrap:anywhere; }
+#tradersSlot .p2p-stat strong { overflow-wrap:anywhere; word-break:normal; line-height:1.35; }
+#tradersSlot .p2p-toolbar > *, #tradersSlot .p2p-form > *,
+#enterpriseSlot input, #enterpriseSlot select { max-width:100%; }
+#tradersSlot .p2p-global-unit-control { display:flex; align-items:center; flex-wrap:wrap; gap:.45rem .7rem; padding:.65rem .85rem; margin:0 0 .85rem; border:1px solid var(--border-color); border-radius:9px; background:var(--bg-secondary); color:var(--text-secondary); font-size:.82rem; }
+#tradersSlot .p2p-global-unit-control strong { color:var(--text-primary); }
+#tradersSlot .p2p-global-unit-control small { margin-left:auto; }
+#enterpriseSlot .section > *, #enterpriseSlot .content-box > * { max-width:100%; }
+@media(max-width:640px) {
+    #tradersSlot .p2p-stat-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    #tradersSlot .p2p-toolbar select, #tradersSlot .p2p-toolbar button { flex:1 1 100%; width:100%; }
+    #tradersSlot .p2p-global-unit-control small { flex-basis:100%; margin-left:0; }
+    #enterpriseSlot #marginTab .margin-grid-2 { grid-template-columns:minmax(0,1fr) !important; }
+    #enterpriseSlot .section-title { overflow-wrap:anywhere; }
+}
+
+/* Trade Route Margin Calculator: keep every field and result inside its card on mobile and desktop */
+#tradersSlot #marginTab, #enterpriseSlot #marginTab { width:100%; max-width:100%; min-width:0; overflow:hidden; }
+#tradersSlot #marginTab .section, #enterpriseSlot #marginTab .section,
+#tradersSlot #marginTab .content-box, #enterpriseSlot #marginTab .content-box { width:100%; max-width:100% !important; min-width:0; box-sizing:border-box; }
+#tradersSlot #marginTab .content-box, #enterpriseSlot #marginTab .content-box { overflow:hidden; }
+#tradersSlot #marginTab .margin-grid-2, #enterpriseSlot #marginTab .margin-grid-2 { grid-template-columns:repeat(2,minmax(0,1fr)) !important; min-width:0; }
+#tradersSlot #marginTab .trade-form-group, #enterpriseSlot #marginTab .trade-form-group { min-width:0; max-width:100%; }
+#tradersSlot #marginTab input, #tradersSlot #marginTab select, #tradersSlot #marginTab button,
+#enterpriseSlot #marginTab input, #enterpriseSlot #marginTab select, #enterpriseSlot #marginTab button { width:100%; max-width:100%; min-width:0; box-sizing:border-box; }
+#tradersSlot #marginTab h3, #tradersSlot #marginTab h4, #tradersSlot #marginTab p, #tradersSlot #marginTab label,
+#enterpriseSlot #marginTab h3, #enterpriseSlot #marginTab h4, #enterpriseSlot #marginTab p, #enterpriseSlot #marginTab label { overflow-wrap:anywhere; }
+@media(max-width:640px) {
+    #tradersSlot #marginTab .margin-grid-2, #enterpriseSlot #marginTab .margin-grid-2 { grid-template-columns:minmax(0,1fr) !important; }
+}
+
+
+/* Refined margin calculator results: shared by Traders and Enterprise */
+#marginTab .margin-results-box { padding:clamp(.85rem,2.5vw,1.35rem); overflow:hidden; }
+#marginTab .margin-results-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; width:100%; }
+#marginTab .margin-result-card { min-width:0; padding:1rem; border:1px solid var(--border-color); border-radius:12px; background:var(--bg-primary); display:flex; flex-direction:column; justify-content:space-between; gap:.7rem; }
+#marginTab .margin-result-card span { color:var(--text-secondary); font-size:.82rem; line-height:1.45; overflow-wrap:anywhere; }
+#marginTab .margin-result-card strong { color:var(--text-primary); font-size:clamp(1.1rem,3.6vw,1.55rem); line-height:1.25; font-weight:800; overflow-wrap:anywhere; word-break:break-word; font-variant-numeric:tabular-nums; }
+#marginTab .margin-result-positive { border-left:4px solid var(--success-green); }
+#marginTab .margin-result-positive strong { color:var(--success-green); }
+#marginTab .margin-result-total { grid-column:1 / -1; background:var(--bg-secondary); }
+#marginTab .margin-result-total strong { font-size:clamp(1.35rem,4.2vw,1.9rem); }
+#marginTab .margin-breakeven-card { margin-top:1rem; padding:1rem; border:1px solid rgba(35,107,66,.2); border-radius:12px; background:rgba(35,107,66,.07); min-width:0; }
+#marginTab .margin-breakeven-card h4 { margin:0 0 .85rem; font-size:.95rem; }
+#marginTab .margin-break-even-main { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem 1rem; padding:.8rem; border-radius:9px; background:var(--bg-primary); }
+#marginTab .margin-break-even-main span { color:var(--text-secondary); font-size:.82rem; }
+#marginTab .margin-break-even-main strong { font-size:clamp(1.05rem,3.5vw,1.35rem); overflow-wrap:anywhere; }
+#marginTab .margin-break-even-details { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.65rem 1rem; margin-top:.9rem; font-size:.82rem; }
+#marginTab .margin-break-even-details span { color:var(--text-secondary); }
+#marginTab .margin-break-even-details b { text-align:right; overflow-wrap:anywhere; }
+#marginTab .margin-result-note { margin:.85rem 0 0; color:var(--text-secondary); font-size:.75rem; line-height:1.5; }
+@media(max-width:480px) { #marginTab .margin-results-grid { grid-template-columns:minmax(0,1fr); } #marginTab .margin-result-total { grid-column:auto; } #marginTab .margin-break-even-details { grid-template-columns:minmax(0,1fr); gap:.25rem; } #marginTab .margin-break-even-details b { text-align:left; margin-bottom:.4rem; } }
+
+
+/* PORT NOTE: the selectors above used [style*="grid-template-columns…"] to reach the margin
+   calculator's inline-styled grids. React writes style attributes differently, so those grids
+   now carry the class .margin-grid-2 and the selectors target that class instead. */

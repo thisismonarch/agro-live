@@ -1,0 +1,11 @@
+# Bun settings for this project (supply-chain safety).
+[install]
+# `bun add` saves exact versions instead of ^ranges.
+exact = true
+# Only install package versions that have been public for at least 7 days.
+# Malicious releases are usually caught and removed within that window.
+minimumReleaseAge = 604800 # seconds (7 days)
+
+# Packages' install scripts (postinstall etc.) never run unless the package is
+# listed under "trustedDependencies" in package.json. Keep that list empty
+# unless a package truly needs it, and review the package first.

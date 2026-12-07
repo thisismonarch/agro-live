@@ -1,0 +1,16 @@
+/* Agrofix legacy styles: admin dashboard + country-table toggles
+   Injected at runtime by v56AdminCss() in legacy/index.html (lines 7607-7619). */
+
+.v56-admin{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;z-index:12000;padding:16px}
+.v56-admin-card{background:var(--bg-primary);border-radius:14px;width:min(960px,100%);max-height:90vh;display:flex;flex-direction:column;overflow:hidden}
+.v56-admin-head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--border-color)}
+.v56-admin-tabs{display:flex;gap:6px;flex-wrap:wrap;padding:10px 18px;border-bottom:1px solid var(--border-color)}
+.v56-admin-tabs button{border:1px solid var(--border-color);background:none;border-radius:999px;padding:6px 12px;cursor:pointer}
+.v56-admin-tabs button.on{background:#236b42;color:#fff;border-color:#236b42}
+.v56-admin-body{padding:16px 18px;overflow:auto}
+.v56-row{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--border-color);flex-wrap:wrap}
+.v56-actions{display:flex;gap:6px}
+.v56-limit{display:flex;gap:6px;align-items:center;margin:0 0 10px;flex-wrap:wrap}
+.v56-limit button{border:1px solid var(--border-color);background:none;border-radius:999px;padding:4px 12px;cursor:pointer}
+.v56-limit button.on{background:#236b42;color:#fff;border-color:#236b42}
+.v56-count{font-size:.85rem;color:var(--text-secondary);margin-left:6px}

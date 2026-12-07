@@ -1,0 +1,448 @@
+/* Agrofix legacy styles: dark-mode contrast refinements
+   Copied verbatim from legacy/index.html lines 906-1350 (same order as the original cascade). */
+
+/* ===== Dark-mode contrast and component surface refinement ===== */
+html.dark-mode {
+    color-scheme: dark;
+    --text-primary: #FFFFFF;
+    --text-secondary: #D5DED7;
+    --bg-primary: #0B110D;
+    --bg-secondary: #17231B;
+    --border-color: #34463A;
+    --card-bg: #142018;
+    --card-hover: #1B2B20;
+}
+html.dark-mode body,
+html.dark-mode .terminal,
+html.dark-mode .page-tab,
+html.dark-mode .tab-content {
+    color: #FFFFFF;
+}
+html.dark-mode p,
+html.dark-mode label,
+html.dark-mode small,
+html.dark-mode li,
+html.dark-mode .metric-unit,
+html.dark-mode .metric-label,
+html.dark-mode .mover-note,
+html.dark-mode .digest-col-title,
+html.dark-mode .meta-label,
+html.dark-mode .route-meta,
+html.dark-mode .watch-row,
+html.dark-mode .inherit-group > summary,
+html.dark-mode .inherit-count,
+html.dark-mode .contents-head,
+html.dark-mode .digest-foot,
+html.dark-mode .trade-form-group label,
+html.dark-mode .header p,
+html.dark-mode .top-bar-left p {
+    color: #D5DED7 !important;
+}
+html.dark-mode .metric-value,
+html.dark-mode .mover-name,
+html.dark-mode .meta-value,
+html.dark-mode .section-title,
+html.dark-mode .data-table td,
+html.dark-mode .data-table th,
+html.dark-mode .watch-label,
+html.dark-mode .syn-quote,
+html.dark-mode .content-chip,
+html.dark-mode .page-nav-btn,
+html.dark-mode .currency-btn,
+html.dark-mode .theme-toggle,
+html.dark-mode .logout-btn,
+html.dark-mode .btn-toggle,
+html.dark-mode select,
+html.dark-mode input,
+html.dark-mode textarea {
+    color: #FFFFFF;
+}
+html.dark-mode .top-bar,
+html.dark-mode .controls-bar,
+html.dark-mode .metric-card,
+html.dark-mode .content-box,
+html.dark-mode .trade-panel,
+html.dark-mode .route-card,
+html.dark-mode .position-card,
+html.dark-mode .modal-content,
+html.dark-mode .info-card,
+html.dark-mode .watchlist-item,
+html.dark-mode .inherit-group,
+html.dark-mode .page-contents,
+html.dark-mode .profile-menu,
+html.dark-mode .nav-dropdown-menu,
+html.dark-mode .chart-container {
+    background: #142018 !important;
+    border-color: #34463A !important;
+    color: #FFFFFF;
+}
+html.dark-mode .data-table th,
+html.dark-mode .data-table tbody tr:hover,
+html.dark-mode .page-contents,
+html.dark-mode .content-chip,
+html.dark-mode .watchlist-item,
+html.dark-mode .wl-add-panel,
+html.dark-mode .risk-display,
+html.dark-mode .inherit-group > summary {
+    background-color: #1A2A20 !important;
+}
+html.dark-mode .data-table td,
+html.dark-mode .data-table th,
+html.dark-mode .mover,
+html.dark-mode .watch-row,
+html.dark-mode .digest-foot,
+html.dark-mode .chart-tabs {
+    border-color: #34463A !important;
+}
+html.dark-mode input::placeholder,
+html.dark-mode textarea::placeholder {
+    color: #AEBBB1 !important;
+    opacity: 1;
+}
+html.dark-mode .currency-btn:not(.active),
+html.dark-mode .btn-toggle:not(.active),
+html.dark-mode .theme-toggle,
+html.dark-mode .logout-btn {
+    background: #1A2A20 !important;
+    border-color: #405447 !important;
+}
+html.dark-mode .currency-btn.active,
+html.dark-mode .btn-toggle.active {
+    background: #236B42 !important;
+    border-color: #69A77E !important;
+    color: #FFFFFF !important;
+}
+html.dark-mode .wallet-info.connected {
+    color: #FFFFFF !important;
+    background: rgba(35,107,66,0.24) !important;
+    border-color: #69A77E !important;
+}
+html.dark-mode .demo-note,
+html.dark-mode .alert-banner {
+    background: #1D2A20 !important;
+    border-color: #607C63 !important;
+    color: #F4F7F4 !important;
+}
+html.dark-mode .badge-surplus,
+html.dark-mode .badge-deficit,
+html.dark-mode .badge-moderate {
+    filter: brightness(0.82) saturate(0.9);
+}
+html.dark-mode .login-box {
+    border: 1px solid #34463A;
+    color: #FFFFFF;
+}
+html.dark-mode .login-box p {
+    color: #D5DED7 !important;
+}
+html.dark-mode .login-box input {
+    background: #1A2A20 !important;
+    color: #FFFFFF !important;
+    border-color: #405447 !important;
+}
+html.dark-mode .metric-card,
+html.dark-mode .content-box,
+html.dark-mode .route-card,
+html.dark-mode .position-card,
+html.dark-mode .info-card,
+html.dark-mode .watchlist-item {
+    box-shadow: 0 5px 18px rgba(0,0,0,0.22);
+}
+html.dark-mode .wallet-info,
+html.dark-mode #tradingWalletStatus {
+    color: #FFFFFF !important;
+}
+
+
+/* ===== Final dark-mode readability pass: digest, market status and Pro data ===== */
+html.dark-mode .whatsapp-digest,
+html.dark-mode .whatsapp-preview,
+html.dark-mode .digest-preview,
+html.dark-mode .whatsapp-message,
+html.dark-mode .digest-message,
+html.dark-mode .wa-preview,
+html.dark-mode .whatsapp-card,
+html.dark-mode .digest-card {
+    background: #17251C !important;
+    background-color: #17251C !important;
+    color: #FFFFFF !important;
+    border-color: #405447 !important;
+}
+html.dark-mode .whatsapp-digest *,
+html.dark-mode .whatsapp-preview *,
+html.dark-mode .digest-preview *,
+html.dark-mode .whatsapp-message *,
+html.dark-mode .digest-message *,
+html.dark-mode .wa-preview *,
+html.dark-mode .whatsapp-card *,
+html.dark-mode .digest-card {
+    color: #F4F7F4;
+}
+
+/* Status pills in country and regional market tables/cards. */
+html.dark-mode #countryTable .status,
+html.dark-mode #countryTable td.status,
+html.dark-mode #regionalTable .status,
+html.dark-mode #regionalTable td.status,
+html.dark-mode .country-status,
+html.dark-mode .regional-status,
+html.dark-mode .status-cell,
+html.dark-mode .market-status,
+html.dark-mode .status-badge {
+    color: #FFFFFF !important;
+    background-color: #294333 !important;
+    border-color: #52745C !important;
+}
+html.dark-mode .status-cell *,
+html.dark-mode .market-status *,
+html.dark-mode .country-status *,
+html.dark-mode .regional-status * { color: #FFFFFF !important; }
+
+/* Pro > Data chart tabs, chart labels, legends, explanatory text and panels. */
+html.dark-mode #dataBlock,
+html.dark-mode #dataBlock .section,
+html.dark-mode #dataBlock .content-box,
+html.dark-mode #dataBlock .chart-container,
+html.dark-mode #dataBlock .tab-content,
+html.dark-mode #dataBlock .chart-tabs,
+html.dark-mode #proBlock #dataBlock,
+html.dark-mode .pro-data,
+html.dark-mode .pro-data-panel {
+    background-color: #142018 !important;
+    color: #FFFFFF !important;
+    border-color: #34463A !important;
+}
+html.dark-mode #dataBlock h1,
+html.dark-mode #dataBlock h2,
+html.dark-mode #dataBlock h3,
+html.dark-mode #dataBlock h4,
+html.dark-mode #dataBlock p,
+html.dark-mode #dataBlock span,
+html.dark-mode #dataBlock label,
+html.dark-mode #dataBlock small,
+html.dark-mode #dataBlock strong,
+html.dark-mode #dataBlock .section-title,
+html.dark-mode #dataBlock .chart-tab,
+html.dark-mode #dataBlock .tab-btn,
+html.dark-mode #dataBlock .chart-legend,
+html.dark-mode #dataBlock .chart-description,
+html.dark-mode #dataBlock .chart-subtitle,
+html.dark-mode #dataBlock .helper-text {
+    color: #F4F7F4 !important;
+}
+html.dark-mode #dataBlock .chart-tab,
+html.dark-mode #dataBlock .tab-btn {
+    background: #1A2A20 !important;
+    border-color: #405447 !important;
+}
+html.dark-mode #dataBlock .chart-tab.active,
+html.dark-mode #dataBlock .tab-btn.active {
+    background: #236B42 !important;
+    color: #FFFFFF !important;
+    border-color: #69A77E !important;
+}
+html.dark-mode #dataBlock .chart-container,
+html.dark-mode #dataBlock canvas {
+    color: #FFFFFF !important;
+}
+
+/* Equity curve title, legend, axes and adjacent labels. */
+html.dark-mode #equityChart,
+html.dark-mode #equityChart + *,
+html.dark-mode .equity-chart,
+html.dark-mode .equity-curve,
+html.dark-mode .equity-section,
+html.dark-mode .equity-section *,
+html.dark-mode [id*="equity"] .section-title,
+html.dark-mode [id*="equity"] p,
+html.dark-mode [id*="equity"] label,
+html.dark-mode [id*="equity"] span {
+    color: #FFFFFF !important;
+}
+html.dark-mode .equity-chart,
+html.dark-mode .equity-curve,
+html.dark-mode .equity-section {
+    background: #142018 !important;
+    border-color: #34463A !important;
+}
+
+
+/* ===== Dark-mode contrast repair: targeted visible components ===== */
+html.dark-mode #regionalBlock #regionalComparisonContainer,
+html.dark-mode #countryBlock .content-box,
+html.dark-mode #countryModalContent,
+html.dark-mode #countryModalContent .country-info,
+html.dark-mode #countryModalContent .info-card,
+html.dark-mode #countryModalContent h3,
+html.dark-mode #countryModalContent p {
+    background-color: #142018 !important;
+    color: #F7FAF7 !important;
+    border-color: #405447 !important;
+}
+html.dark-mode #regionalBlock #regionalComparisonContainer table,
+html.dark-mode #regionalBlock #regionalComparisonContainer thead,
+html.dark-mode #regionalBlock #regionalComparisonContainer tbody,
+html.dark-mode #regionalBlock #regionalComparisonContainer tr,
+html.dark-mode #regionalBlock #regionalComparisonContainer th,
+html.dark-mode #regionalBlock #regionalComparisonContainer td {
+    background-color: #142018 !important;
+    color: #F7FAF7 !important;
+    border-color: #405447 !important;
+}
+html.dark-mode #regionalBlock #regionalComparisonContainer th {
+    background-color: #203629 !important;
+    color: #FFFFFF !important;
+}
+html.dark-mode #regionalBlock #regionalComparisonContainer td span {
+    background: #31543D !important;
+    background-color: #31543D !important;
+    color: #FFFFFF !important;
+    border: 1px solid #6F9B79 !important;
+}
+html.dark-mode #regionalBlock #regionalComparisonContainer > div[style*="background"] {
+    background: #1B3023 !important;
+    background-color: #1B3023 !important;
+    color: #F7FAF7 !important;
+    border: 1px solid #45664E !important;
+}
+html.dark-mode #regionalBlock #regionalComparisonContainer > div[style*="background"] * {
+    color: #F7FAF7 !important;
+}
+
+/* Country market analysis status pills and the country-detail status card. */
+html.dark-mode #countryBlock .badge,
+html.dark-mode #countryBlock .badge-surplus,
+html.dark-mode #countryBlock .badge-deficit,
+html.dark-mode #countryBlock .badge-moderate,
+html.dark-mode #countryModalContent .badge {
+    background: #31543D !important;
+    background-color: #31543D !important;
+    color: #FFFFFF !important;
+    border: 1px solid #6F9B79 !important;
+    filter: none !important;
+}
+html.dark-mode #countryModalContent .info-card > div,
+html.dark-mode #countryModalContent .info-card > div * {
+    color: #FFFFFF !important;
+}
+html.dark-mode #countryModalContent .info-card {
+    background: #1B3023 !important;
+}
+
+/* Overview metrics and all four technical-analysis chart tabs. */
+html.dark-mode #overviewTab #metrics .metric-card,
+html.dark-mode #overviewTab #metrics .metric-label,
+html.dark-mode #overviewTab #metrics .metric-value,
+html.dark-mode #overviewTab #metrics .metric-unit {
+    color: #FFFFFF !important;
+}
+html.dark-mode #overviewTab #metrics .metric-card {
+    background: #1B3023 !important;
+    border-color: #45664E !important;
+}
+html.dark-mode #overviewTab .section > .content-box:has(.chart-tabs),
+html.dark-mode #overviewTab .chart-tabs,
+html.dark-mode #overviewTab .tab-content,
+html.dark-mode #overviewTab .chart-container {
+    background: #142018 !important;
+    color: #FFFFFF !important;
+    border-color: #405447 !important;
+}
+html.dark-mode #overviewTab .chart-tabs .chart-tab {
+    color: #EAF2EC !important;
+    background: #203629 !important;
+    border: 1px solid #45664E !important;
+}
+html.dark-mode #overviewTab .chart-tabs .chart-tab.active {
+    color: #FFFFFF !important;
+    background: #236B42 !important;
+    border-color: #8AB995 !important;
+}
+html.dark-mode #overviewTab .chart-tabs .chart-tab:hover {
+    color: #FFFFFF !important;
+    background: #31543D !important;
+}
+
+/* Equity Curve heading and chart panel (the heading is in #equityBlock). */
+html.dark-mode #equityBlock .section-title,
+html.dark-mode #equityBlock .content-box,
+html.dark-mode #equityBlock .chart-container,
+html.dark-mode #equityBlock .chart-container * {
+    color: #FFFFFF !important;
+    background-color: #142018 !important;
+    border-color: #405447 !important;
+}
+
+html.dark-mode .volatility-summary-box {
+    background: #203629 !important;
+    background-color: #203629 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #45664E !important;
+}
+html.dark-mode .volatility-summary-box * { color: #FFFFFF !important; }
+
+/* WhatsApp digest preview: override its hard-coded pale message bubble. */
+html.dark-mode #whatsappModal > div,
+html.dark-mode #whatsappModal > div > div[style*="padding:1.5rem"] {
+    background: #142018 !important;
+    background-color: #142018 !important;
+    color: #F7FAF7 !important;
+}
+html.dark-mode #whatsappModal div[style*="background:#dcdfd6"],
+html.dark-mode #whatsappModal div[style*="background: #dcdfd6"] {
+    background: #203629 !important;
+    background-color: #203629 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #45664E !important;
+}
+html.dark-mode #whatsappModal div[style*="background:rgba(37,211,102"],
+html.dark-mode #whatsappModal div[style*="background: rgba(37,211,102"] {
+    background: #1B3023 !important;
+    background-color: #1B3023 !important;
+    color: #F7FAF7 !important;
+}
+html.dark-mode #whatsappModal p,
+html.dark-mode #whatsappModal li,
+html.dark-mode #whatsappModal strong,
+html.dark-mode #whatsappModal div {
+    color: #F7FAF7;
+}
+
+
+
+/* Dark-only summary treatments; preserve original light-mode surfaces. */
+html.dark-mode .current-price-summary-box {
+    background: #203629 !important;
+    background-color: #203629 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #45664E !important;
+}
+html.dark-mode .current-price-summary-box * { color: #FFFFFF !important; }
+html.dark-mode .data-explanatory-box {
+    background: #203629 !important;
+    background-color: #203629 !important;
+    color: #F7FAF7 !important;
+    border: 1px solid #52745C !important;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.025);
+    line-height: 1.6;
+}
+html.dark-mode .data-explanatory-box * { color: #F7FAF7 !important; }
+    
+/* Country Market Analysis: dark-mode status colours only. Match Weather Impact & Yield. */
+html.dark-mode #countryBlock .badge-deficit,
+html.dark-mode #countryModalContent .badge-deficit {
+    background: rgba(231, 76, 60, 0.18) !important;
+    background-color: rgba(231, 76, 60, 0.18) !important;
+    color: #E74C3C !important;
+    border: 1px solid #E74C3C !important;
+    filter: none !important;
+}
+html.dark-mode #countryBlock .badge-moderate,
+html.dark-mode #countryModalContent .badge-moderate {
+    background: rgba(165, 115, 62, 0.20) !important;
+    background-color: rgba(165, 115, 62, 0.20) !important;
+    color: #D9A15F !important;
+    border: 1px solid #A5733E !important;
+    filter: none !important;
+}
+

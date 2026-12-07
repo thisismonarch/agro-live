@@ -1,0 +1,222 @@
+/* Agrofix legacy styles: dark mode
+   Copied verbatim from legacy/index.html lines 657-872 (same order as the original cascade). */
+
+/* ============ DARK MODE COMPREHENSIVE STYLING ============ */
+
+/* Terminal Message Styling */
+html.dark-mode [style*="background:var(--bg-primary); padding:1rem; border-radius:8px; border-left:3px solid"] {
+    background: var(--card-bg) !important;
+    color: var(--text-primary) !important;
+    border-left-color: var(--teal-accent-dark) !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+html.dark-mode [style*="background:var(--bg-primary); padding:1rem; border-radius:8px; margin-left:auto"] {
+    background: rgba(35,107,66,0.15) !important;
+    color: var(--text-primary) !important;
+    border-left: 3px solid var(--gold-accent-dark) !important;
+    box-shadow: 0 2px 8px rgba(35,107,66,0.1);
+}
+
+/* Input Fields Dark Mode */
+html.dark-mode input[type="text"],
+html.dark-mode input[type="email"],
+html.dark-mode input[type="password"],
+html.dark-mode input[type="number"],
+html.dark-mode select,
+html.dark-mode textarea {
+    background: var(--card-bg) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+html.dark-mode input:focus,
+html.dark-mode select:focus,
+html.dark-mode textarea:focus {
+    background: rgba(35,107,66,0.05) !important;
+    border-color: var(--gold-accent-dark) !important;
+    box-shadow: 0 0 0 3px rgba(255,180,77,0.2) !important;
+}
+
+/* Button Dark Mode
+   [onclick*="terminal"] matched buttons whose onclick attribute mentioned "terminal" (the Terminal nav
+   button, New chat, suggestions, previous chats, Send). React has no onclick attribute: those buttons
+   carry the class .onclick-terminal instead. */
+html.dark-mode button[style*="background:var(--gold-accent)"],
+html.dark-mode button.onclick-terminal {
+    background: linear-gradient(135deg, var(--gold-accent-dark), #F59E0B) !important;
+    color: #000 !important;
+    box-shadow: 0 4px 12px rgba(35,107,66,0.25) !important;
+}
+
+html.dark-mode button[style*="background:var(--gold-accent)"]:hover,
+html.dark-mode button.onclick-terminal:hover {
+    box-shadow: 0 6px 16px rgba(35,107,66,0.4) !important;
+    transform: translateY(-2px);
+}
+
+/* Tab Content Dark Mode */
+html.dark-mode [id^="tab-"] {
+    background: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Chart Container Dark Mode */
+html.dark-mode canvas {
+    filter: none;
+}
+
+html.dark-mode .chart-container {
+    background: var(--card-bg);
+    border-color: var(--border-color);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+/* Modal and Overlay Dark Mode */
+html.dark-mode .modal-overlay {
+    background: rgba(0,0,0,0.7) !important;
+}
+
+html.dark-mode .modal-content,
+html.dark-mode .modal {
+    background: var(--card-bg) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5) !important;
+}
+
+/* Table Dark Mode */
+html.dark-mode table {
+    background: var(--card-bg);
+    color: var(--text-primary);
+}
+
+html.dark-mode thead {
+    background: var(--card-hover);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+html.dark-mode tbody tr:hover {
+    background: var(--card-hover);
+}
+
+html.dark-mode tbody tr {
+    border-bottom-color: var(--border-color);
+}
+
+/* Alert Banner Dark Mode */
+html.dark-mode .alert-banner {
+    background: rgba(35,107,66,0.1) !important;
+    border-color: var(--gold-accent-dark) !important;
+    color: var(--gold-accent-dark) !important;
+}
+
+html.dark-mode .alert-banner.success {
+    background: rgba(16,185,129,0.1) !important;
+    border-color: var(--success-green) !important;
+    color: var(--success-green) !important;
+}
+
+html.dark-mode .alert-banner.danger {
+    background: rgba(239,68,68,0.1) !important;
+    border-color: #FF6B6B !important;
+    color: #FF6B6B !important;
+}
+
+html.dark-mode .alert-banner.info {
+    background: rgba(59,130,246,0.1) !important;
+    border-color: #60A5FA !important;
+    color: #60A5FA !important;
+}
+
+/* Toast Notifications Dark Mode */
+html.dark-mode .toast {
+    background: var(--card-bg) !important;
+    color: var(--text-primary) !important;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.4) !important;
+    border-left-color: var(--gold-accent-dark) !important;
+}
+
+/* Tab Buttons Dark Mode */
+html.dark-mode .tab-btn {
+    background: var(--card-bg) !important;
+    color: var(--text-secondary) !important;
+    border-color: var(--border-color) !important;
+}
+
+html.dark-mode .tab-btn.active {
+    background: linear-gradient(135deg, rgba(35,107,66,0.2), rgba(35,107,66,0.2)) !important;
+    color: var(--gold-accent-dark) !important;
+    border-color: var(--gold-accent-dark) !important;
+}
+
+html.dark-mode .tab-btn:hover {
+    background: var(--card-hover) !important;
+    border-color: var(--gold-accent-dark) !important;
+}
+
+/* Metric Cards Dark Mode */
+html.dark-mode .metric-label,
+html.dark-mode .metric-value {
+    color: var(--text-primary) !important;
+}
+
+/* Text Color for all elements */
+html.dark-mode {
+    color: var(--text-primary);
+}
+
+html.dark-mode h1, html.dark-mode h2, html.dark-mode h3, html.dark-mode h4, html.dark-mode h5, html.dark-mode h6 {
+    color: var(--text-primary);
+}
+
+html.dark-mode p, html.dark-mode span, html.dark-mode div {
+    color: inherit;
+}
+
+html.dark-mode .text-secondary {
+    color: var(--text-secondary) !important;
+}
+
+/* Link Colors Dark Mode */
+html.dark-mode a {
+    color: var(--teal-accent-dark);
+}
+
+html.dark-mode a:hover {
+    color: var(--gold-accent-dark);
+}
+
+
+@media (max-width: 768px) {
+    .terminal { padding: 5.5rem 1rem 1.5rem 1rem; }
+    .controls-bar { padding: 1.5rem; margin-bottom: 1.5rem; }
+    .trade-panel { grid-template-columns: 1fr; }
+    .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+    .routes-grid { grid-template-columns: 1fr; }
+    .chart-container { height: 250px; }
+    .market-share-grid { grid-template-columns: 1fr !important; }
+    .header h1 { font-size: 28px; }
+    .section-title { font-size: 18px; }
+    
+    .nav-dropdown-container {
+        top: 10px;
+        right: 10px;
+    }
+    
+    .nav-dropdown-trigger {
+        padding: 0.75rem 1rem;
+        font-size: 13px;
+    }
+    
+    .nav-dropdown-menu {
+        min-width: 200px;
+    }
+    
+    .nav-dropdown-item {
+        padding: 0.8rem 1rem;
+        font-size: 13px;
+    }
+}
+    
