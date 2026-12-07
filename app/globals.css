@@ -1,0 +1,53 @@
+/*
+ * Agrofix global styles
+ *
+ * Layer order (lowest priority first):
+ *   theme     Tailwind design tokens
+ *   base      (Tailwind Preflight is intentionally NOT loaded: the original app was
+ *             designed on browser defaults plus its own reset, and Preflight would
+ *             change headings, buttons, lists and borders)
+ *   legacy    the original Agrofix stylesheet, copied verbatim, same cascade order
+ *   components
+ *   utilities Tailwind utility classes
+ *
+ * Utilities sit above `legacy`, just as the original's inline style="" attributes
+ * beat its stylesheet. Legacy `!important` rules still win, as they did before.
+ */
+@layer theme, base, legacy, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@import "../styles/legacy/01-base.css" layer(legacy);
+@import "../styles/legacy/02-header-responsive.css" layer(legacy);
+@import "../styles/legacy/03-nav-dropdown.css" layer(legacy);
+@import "../styles/legacy/04-dark-mode.css" layer(legacy);
+@import "../styles/legacy/05-theme.css" layer(legacy);
+@import "../styles/legacy/06-dark-mode-refinements.css" layer(legacy);
+@import "../styles/legacy/07-wallet.css" layer(legacy);
+@import "../styles/legacy/08-calculators.css" layer(legacy);
+@import "../styles/legacy/09-marketplace.css" layer(legacy);
+@import "../styles/legacy/10-layout-patches-v38-v39.css" layer(legacy);
+@import "../styles/legacy/11-patches-v48-v81.css" layer(legacy);
+@import "../styles/legacy/12-admin.css" layer(legacy);
+@import "../styles/legacy/13-terminal.css" layer(legacy);
+
+/* Dark mode is a class on <html> (html.dark-mode), as in the original. */
+@custom-variant dark (&:where(.dark-mode, .dark-mode *));
+
+/* Brand tokens -> Tailwind colours. They read the original CSS variables, so they
+   follow light/dark mode automatically: text-muted, bg-surface, border-line, text-brand... */
+@theme inline {
+  --color-brand: var(--gold-accent);
+  --color-brand-dark: var(--primary-brown);
+  --color-ink: var(--text-primary);
+  --color-muted: var(--text-secondary);
+  --color-surface: var(--bg-primary);
+  --color-surface-2: var(--bg-secondary);
+  --color-line: var(--border-color);
+  --color-cream: var(--cream-bg);
+  --color-success: var(--success-green);
+  --color-danger: var(--danger-red);
+  --color-info: var(--info-blue);
+  --color-solana: var(--solana-purple);
+}
